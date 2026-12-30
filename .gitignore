@@ -4,3 +4,5 @@
 __pycache__/  
 #where we'll keep secret API keys later.
 .env
+#where all the data is
+data/
