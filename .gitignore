@@ -1,0 +1,6 @@
+.venv/
+# the virtual environment: large, and anyone can recreate it
+__pycache__/ 
+#is a folder of temporary files Python makes to start faster.
+.env 
+#is a file where we'll keep secret API keys later.
